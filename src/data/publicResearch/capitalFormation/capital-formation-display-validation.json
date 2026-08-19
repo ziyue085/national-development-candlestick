@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0.0",
+  "phase": "Phase 13",
+  "phaseName": "Capital Formation Display Semantics and Visual Design Validation",
+  "finalRating": "PASS_WITH_LIMITATIONS",
+  "generatedAt": "2026-07-13",
+  "sourceResearchPhase": "Phase 12",
+  "sourceResearchCommit": "9e96d01575b02d16bac9b2a1b96676a55a14d7d6",
+  "indicator": {
+    "canonicalIndicatorId": "grossFixedCapitalFormationShare",
+    "wdiCode": "NE.GDI.FTOT.ZS",
+    "unit": "% of GDP",
+    "note": "固定资本形成占 GDP 是结构性比例，不是资本回报率、不是投资效率。"
+  },
+  "dataScope": {
+    "countries": ["CHN", "USA", "JPN", "IND"],
+    "startYear": 2000,
+    "endYear": 2023,
+    "levelRecordCount": 96,
+    "pairedRecordCount": 92
+  },
+  "canonicalCountryMedians": {
+    "CHN": 41.29252605343305,
+    "USA": 21.313555163771298,
+    "JPN": 26.59568085525155,
+    "IND": 30.3941892413748
+  },
+  "canonicalStateCounts": {
+    "investmentLevel": {
+      "high": 46,
+      "low": 46
+    },
+    "investmentGrowthState": {
+      "I1": 43,
+      "I2": 41,
+      "I3": 3,
+      "I4": 5
+    },
+    "jointMomentumState": {
+      "A": 80,
+      "B": 4,
+      "C": 3,
+      "D": 5
+    }
+  },
+  "qualification": {
+    "displayLayerCandidate": true,
+    "displayLayerEligible": true,
+    "displayLayerEligibilityStatus": "eligibleViaHeuristicDesignValidation",
+    "recommendedDeliveryMode": "onDemand",
+    "recommendedContentMode": "continuousShareTrackWithMedianContext",
+    "defaultEnabled": false,
+    "heuristicValidationCompleted": true,
+    "realUserValidationCompleted": false,
+    "formalFrontendIntegrationCompleted": false,
+    "formalCloseEligible": false,
+    "formalScoreEligible": false,
+    "formalKlineEligible": false,
+    "eligibleMeans": "具备进入正式集成阶段的资格（不代表正式集成已完成、真实用户验证已完成、不会发生误读或移动端已验收）"
+  },
+  "schemeDecision": {
+    "A": "retain_as_core_continuous_value_expression",
+    "B": "retain_as_lightweight_country_relative_context",
+    "C": "reject_due_to_state_track_conflict_and_information_loss",
+    "D": "approve_as_on_demand_delivery_container",
+    "E": "approve_as_display_content_when_opened"
+  },
+  "displaySemantics": {
+    "oneYear": {
+      "primary": "真实年度固定资本形成率（连续值折线）",
+      "context": ["本国历史中位数参考线", "轻量 high/low 上下文（相对自身历史，不写优劣）", "年度 Tooltip"]
+    },
+    "fiveYear": {
+      "primary": ["窗口均值", "窗口最小—最大范围"],
+      "tooltip": ["startShare", "endShare", "changePp", "highYearCount", "lowYearCount", "medianCrossingCount", "dominantBand（或 mixed）", "IStateCounts", "containsI3", "containsI4"]
+    },
+    "tenYear": {
+      "primary": ["窗口均值", "窗口最小—最大范围"],
+      "tooltip": ["startShare", "endShare", "changePp", "highYearCount", "lowYearCount", "medianCrossingCount", "dominantBand（或 mixed）", "IStateCounts", "containsI3", "containsI4"]
+    },
+    "prohibited": [
+      "资本形成 OHLC 蜡烛",
+      "high/low 编码均值",
+      "I 状态编码均值",
+      "最后一年值冒充整个窗口"
+    ]
+  },
+  "permanentBoundaries": [
+    "高投资不等于更好",
+    "低投资不等于不足",
+    "资本形成占 GDP 不是资本回报率",
+    "资本形成占 GDP 不是投资效率",
+    "GDP 增长率 / 投资率不能冒充投资效率",
+    "high/low 只是本国历史上下文",
+    "I1–I4 不是风险等级",
+    "相关性不代表因果",
+    "资本形成不进入正式 Close、评分、排名或 K 线"
+  ],
+  "medianFixNote": "Phase 13 初版曾错误使用 2001—2023 的 92 条配对样本重算中位数，这会与 Phase 12 基于 2000—2023 全部 96 条水平记录的规范中位数产生漂移（如 CHN 41.35 vs 41.29）。最终实现改为使用 Phase 12 规范 countryMedians 与已存 investmentLevel/exploratoryState。",
+  "phase12HistoricalArtifactsUntouched": true
+}

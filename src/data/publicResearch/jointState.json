@@ -1,0 +1,1790 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-07-13T05:07:23.865Z",
+  "indicatorPair": {
+    "gdpGrowth": {
+      "sourceId": "WORLD_BANK_WDI",
+      "sourceIndicatorCode": "NY.GDP.MKTP.KD.ZG",
+      "canonicalIndicatorId": "gdpGrowth",
+      "source": "data/real/curated/curated.json",
+      "years": "2000–2023"
+    },
+    "laborProductivity": {
+      "sourceId": "WORLD_BANK_WDI",
+      "sourceIndicatorCode": "SL.GDP.PCAP.EM.KD",
+      "officialIndicatorName": "GDP per person employed (constant 2021 PPP $)",
+      "canonicalIndicatorId": "laborProductivity",
+      "source": "data/phase10/staged/laborProductivity.json",
+      "derivedGrowthYears": "2001–2023"
+    }
+  },
+  "recordCount": 92,
+  "jointStateYears": "2001–2023",
+  "countries": [
+    "CHN",
+    "USA",
+    "JPN",
+    "IND"
+  ],
+  "stateModel": {
+    "note": "状态分类仅由 gdpGrowth 与 laborProductivityGrowth 决定；隐含就业增长为辅助解释字段，不参与分类。",
+    "states": {
+      "A": "广义扩张: gdpGrowth>0 AND laborProductivityGrowth>0",
+      "B": "投入或就业扩张型增长: gdpGrowth>0 AND laborProductivityGrowth<=0",
+      "C": "生产率上升型收缩: gdpGrowth<=0 AND laborProductivityGrowth>0",
+      "D": "广义收缩: gdpGrowth<=0 AND laborProductivityGrowth<=0"
+    },
+    "zeroRule": "使用 > 0 / <= 0；abs(value) < 1e-9 视为机器误差归零，真实小幅增长（如 0.01%）不归零。",
+    "shadowOrdinalCode": "A=+2, B=+1, C=-1, D=-2（影子显示代码，仅用于可视化映射：颜色/排序/时间带/标签，不参与求平均、累计、趋势回归、评分或正式 K 线；A/B/C/D 为类别而非等距连续变量，B 与 C 非绝对优劣）。"
+  },
+  "records": [
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2001,
+      "gdpGrowth": 8.32404695347056,
+      "laborProductivityGrowth": 7.54,
+      "impliedEmploymentGrowth": 0.00729074719611833,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2002,
+      "gdpGrowth": 9.23604870383861,
+      "laborProductivityGrowth": 8.23,
+      "impliedEmploymentGrowth": 0.0092954698682306,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2003,
+      "gdpGrowth": 10.1138119025242,
+      "laborProductivityGrowth": 9.05,
+      "impliedEmploymentGrowth": 0.009755267331721162,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2004,
+      "gdpGrowth": 10.1404291872206,
+      "laborProductivityGrowth": 8.66,
+      "impliedEmploymentGrowth": 0.013624417331314254,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2005,
+      "gdpGrowth": 11.4535130030645,
+      "laborProductivityGrowth": 10.08,
+      "impliedEmploymentGrowth": 0.012477407367954996,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2006,
+      "gdpGrowth": 12.6752842281595,
+      "laborProductivityGrowth": 11.46,
+      "impliedEmploymentGrowth": 0.010903321623537465,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2007,
+      "gdpGrowth": 14.1507710506103,
+      "laborProductivityGrowth": 13.38,
+      "impliedEmploymentGrowth": 0.006798121808170077,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2008,
+      "gdpGrowth": 9.66877608164454,
+      "laborProductivityGrowth": 9.48,
+      "impliedEmploymentGrowth": 0.0017242974209401574,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2009,
+      "gdpGrowth": 9.40610014336416,
+      "laborProductivityGrowth": 9.22,
+      "impliedEmploymentGrowth": 0.0017039016971631682,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2010,
+      "gdpGrowth": 10.5916903885704,
+      "laborProductivityGrowth": 10.13,
+      "impliedEmploymentGrowth": 0.004192230895944782,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2011,
+      "gdpGrowth": 9.46205248298186,
+      "laborProductivityGrowth": 8.87,
+      "impliedEmploymentGrowth": 0.005438160034737516,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2012,
+      "gdpGrowth": 7.8578201481217,
+      "laborProductivityGrowth": 7.79,
+      "impliedEmploymentGrowth": 0.0006291877550950176,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2013,
+      "gdpGrowth": 7.77842954757257,
+      "laborProductivityGrowth": 7.77,
+      "impliedEmploymentGrowth": 0.00007821794165874252,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2014,
+      "gdpGrowth": 7.46100735778161,
+      "laborProductivityGrowth": 7.34,
+      "impliedEmploymentGrowth": 0.0011273277229515433,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2015,
+      "gdpGrowth": 6.98162255562367,
+      "laborProductivityGrowth": 6.9,
+      "impliedEmploymentGrowth": 0.0007635412125694963,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2016,
+      "gdpGrowth": 6.7736886867727,
+      "laborProductivityGrowth": 6.7,
+      "impliedEmploymentGrowth": 0.0006906156211126113,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2017,
+      "gdpGrowth": 6.89123916636191,
+      "laborProductivityGrowth": 7.03,
+      "impliedEmploymentGrowth": -0.0012964667255730422,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2018,
+      "gdpGrowth": 6.757806142324,
+      "laborProductivityGrowth": 6.89,
+      "impliedEmploymentGrowth": -0.0012367280164280459,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2019,
+      "gdpGrowth": 6.06737806333672,
+      "laborProductivityGrowth": 6.48,
+      "impliedEmploymentGrowth": -0.0038751121023973267,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2020,
+      "gdpGrowth": 2.33950385203023,
+      "laborProductivityGrowth": 4.85,
+      "impliedEmploymentGrowth": -0.02394369239837635,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2021,
+      "gdpGrowth": 8.57038414981781,
+      "laborProductivityGrowth": 5.25,
+      "impliedEmploymentGrowth": 0.031547592872378294,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2022,
+      "gdpGrowth": 3.13385438394069,
+      "laborProductivityGrowth": 5.09,
+      "impliedEmploymentGrowth": -0.0186140033881369,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "CHN",
+      "year": 2023,
+      "gdpGrowth": 5.41600334492955,
+      "laborProductivityGrowth": 4.46,
+      "impliedEmploymentGrowth": 0.009151860472234041,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2001,
+      "gdpGrowth": 4.82396626397303,
+      "laborProductivityGrowth": 2.56,
+      "impliedEmploymentGrowth": 0.02207455405589931,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2002,
+      "gdpGrowth": 3.80397532120038,
+      "laborProductivityGrowth": 1.68,
+      "impliedEmploymentGrowth": 0.020888821018886672,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2003,
+      "gdpGrowth": 7.86038147545045,
+      "laborProductivityGrowth": 5.6,
+      "impliedEmploymentGrowth": 0.021405127608432162,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2004,
+      "gdpGrowth": 7.92293661307978,
+      "laborProductivityGrowth": 5.69,
+      "impliedEmploymentGrowth": 0.021127226919101183,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2005,
+      "gdpGrowth": 7.92343062131789,
+      "laborProductivityGrowth": 5.73,
+      "impliedEmploymentGrowth": 0.02074558423643147,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2006,
+      "gdpGrowth": 8.06073257305057,
+      "laborProductivityGrowth": 7.41,
+      "impliedEmploymentGrowth": 0.0060583984084403575,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2007,
+      "gdpGrowth": 7.66081506510766,
+      "laborProductivityGrowth": 7.06,
+      "impliedEmploymentGrowth": 0.0056119471801574505,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2008,
+      "gdpGrowth": 3.08669805950082,
+      "laborProductivityGrowth": 2.65,
+      "impliedEmploymentGrowth": 0.004254243151493586,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2009,
+      "gdpGrowth": 7.8618888330338,
+      "laborProductivityGrowth": 7.31,
+      "impliedEmploymentGrowth": 0.00514293945609734,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2010,
+      "gdpGrowth": 8.49758470165625,
+      "laborProductivityGrowth": 7.89,
+      "impliedEmploymentGrowth": 0.005631520082086006,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2011,
+      "gdpGrowth": 5.24131620024293,
+      "laborProductivityGrowth": 4.25,
+      "impliedEmploymentGrowth": 0.009509028299692357,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2012,
+      "gdpGrowth": 5.45638755164772,
+      "laborProductivityGrowth": 4.56,
+      "impliedEmploymentGrowth": 0.008572949040242195,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2013,
+      "gdpGrowth": 6.38610640091713,
+      "laborProductivityGrowth": 4.59,
+      "impliedEmploymentGrowth": 0.01717283106336276,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2014,
+      "gdpGrowth": 7.41022760516977,
+      "laborProductivityGrowth": 5.6,
+      "impliedEmploymentGrowth": 0.017142306867137913,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2015,
+      "gdpGrowth": 7.99625378567987,
+      "laborProductivityGrowth": 6.25,
+      "impliedEmploymentGrowth": 0.016435329747575222,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2016,
+      "gdpGrowth": 8.25630550176662,
+      "laborProductivityGrowth": 6.52,
+      "impliedEmploymentGrowth": 0.0163002769598819,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2017,
+      "gdpGrowth": 6.79538341902422,
+      "laborProductivityGrowth": 5.15,
+      "impliedEmploymentGrowth": 0.015647964042075246,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2018,
+      "gdpGrowth": 6.45385134495295,
+      "laborProductivityGrowth": 4.95,
+      "impliedEmploymentGrowth": 0.01432921719821767,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2019,
+      "gdpGrowth": 3.87143694070524,
+      "laborProductivityGrowth": 1.24,
+      "impliedEmploymentGrowth": 0.025992067766744897,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2020,
+      "gdpGrowth": -5.77772470687303,
+      "laborProductivityGrowth": -4.61,
+      "impliedEmploymentGrowth": -0.012241584095534441,
+      "stateCode": "D",
+      "stateNameZh": "广义收缩",
+      "stateNameEn": "Broad-Based Contraction",
+      "shadowOrdinalCode": -2,
+      "classificationRule": "gdpGrowth <= 0 AND laborProductivityGrowth <= 0",
+      "interpretation": "总产出与每名就业人员产出同时恶化。通常比单看 GDP 负增长给出更强的动能恶化信号。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2021,
+      "gdpGrowth": 9.68959249191741,
+      "laborProductivityGrowth": 4.46,
+      "impliedEmploymentGrowth": 0.0500631102040725,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2022,
+      "gdpGrowth": 7.6093649776932,
+      "laborProductivityGrowth": 2.35,
+      "impliedEmploymentGrowth": 0.05138607696817976,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "IND",
+      "year": 2023,
+      "gdpGrowth": 7.210224629335,
+      "laborProductivityGrowth": 4.71,
+      "impliedEmploymentGrowth": 0.023877610823560325,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2001,
+      "gdpGrowth": 0.284608556379041,
+      "laborProductivityGrowth": 0.97,
+      "impliedEmploymentGrowth": -0.006788070155699377,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2002,
+      "gdpGrowth": 0.0849888050363319,
+      "laborProductivityGrowth": 1.27,
+      "impliedEmploymentGrowth": -0.011701502863272983,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2003,
+      "gdpGrowth": 1.38010935830795,
+      "laborProductivityGrowth": 1.8,
+      "impliedEmploymentGrowth": -0.004124662492063447,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2004,
+      "gdpGrowth": 2.11294823723127,
+      "laborProductivityGrowth": 2.05,
+      "impliedEmploymentGrowth": 0.0006168372095176622,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2005,
+      "gdpGrowth": 1.8482813374834,
+      "laborProductivityGrowth": 1.39,
+      "impliedEmploymentGrowth": 0.004519985575336838,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2006,
+      "gdpGrowth": 1.54630843078741,
+      "laborProductivityGrowth": 0.93,
+      "impliedEmploymentGrowth": 0.006106295757330793,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2007,
+      "gdpGrowth": 1.72837912865577,
+      "laborProductivityGrowth": 1.01,
+      "impliedEmploymentGrowth": 0.0071119604856526575,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2008,
+      "gdpGrowth": -1.16662209355141,
+      "laborProductivityGrowth": -0.83,
+      "impliedEmploymentGrowth": -0.0033943944091097134,
+      "stateCode": "D",
+      "stateNameZh": "广义收缩",
+      "stateNameEn": "Broad-Based Contraction",
+      "shadowOrdinalCode": -2,
+      "classificationRule": "gdpGrowth <= 0 AND laborProductivityGrowth <= 0",
+      "interpretation": "总产出与每名就业人员产出同时恶化。通常比单看 GDP 负增长给出更强的动能恶化信号。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2009,
+      "gdpGrowth": -5.9359411383964,
+      "laborProductivityGrowth": -4.24,
+      "impliedEmploymentGrowth": -0.017710329348333276,
+      "stateCode": "D",
+      "stateNameZh": "广义收缩",
+      "stateNameEn": "Broad-Based Contraction",
+      "shadowOrdinalCode": -2,
+      "classificationRule": "gdpGrowth <= 0 AND laborProductivityGrowth <= 0",
+      "interpretation": "总产出与每名就业人员产出同时恶化。通常比单看 GDP 负增长给出更强的动能恶化信号。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2010,
+      "gdpGrowth": 4.13645589222239,
+      "laborProductivityGrowth": 4.51,
+      "impliedEmploymentGrowth": -0.003574242730624899,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2011,
+      "gdpGrowth": -0.20035785332982,
+      "laborProductivityGrowth": 0.09,
+      "impliedEmploymentGrowth": -0.0029009676624019987,
+      "stateCode": "C",
+      "stateNameZh": "生产率上升型收缩",
+      "stateNameEn": "Productivity-Up Contraction",
+      "shadowOrdinalCode": -1,
+      "classificationRule": "gdpGrowth <= 0 AND laborProductivityGrowth > 0",
+      "interpretation": "GDP 收缩，但每名就业人员 GDP 上升。与就业人数下降、岗位构成变化、低生产率岗位退出、行业重组或危机期选择效应等机制相容；不得据此断言揭示了低生产率岗位退出，也不得解释为技术效率改善。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2012,
+      "gdpGrowth": 1.64893452981225,
+      "laborProductivityGrowth": 1.63,
+      "impliedEmploymentGrowth": 0.00018630847006062545,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2013,
+      "gdpGrowth": 1.99727653399265,
+      "laborProductivityGrowth": 1.29,
+      "impliedEmploymentGrowth": 0.006982688656260727,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2014,
+      "gdpGrowth": 0.905915486065865,
+      "laborProductivityGrowth": -0.51,
+      "impliedEmploymentGrowth": 0.014231736717920107,
+      "stateCode": "B",
+      "stateNameZh": "投入或就业扩张型增长",
+      "stateNameEn": "Input- or Employment-Led Expansion",
+      "shadowOrdinalCode": 1,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth <= 0",
+      "interpretation": "总产出增长，但每名就业人员产出未同步增长。与就业扩张、劳动投入/工时变化、低生产率岗位扩张、产业结构变化或资本/资源投入拉动等机制相容；不得据此断言增长一定由就业扩张驱动。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2015,
+      "gdpGrowth": 1.79997735783475,
+      "laborProductivityGrowth": 1.21,
+      "impliedEmploymentGrowth": 0.005829239777045192,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2016,
+      "gdpGrowth": 0.704986495111257,
+      "laborProductivityGrowth": -0.41,
+      "impliedEmploymentGrowth": 0.01119576759826546,
+      "stateCode": "B",
+      "stateNameZh": "投入或就业扩张型增长",
+      "stateNameEn": "Input- or Employment-Led Expansion",
+      "shadowOrdinalCode": 1,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth <= 0",
+      "interpretation": "总产出增长，但每名就业人员产出未同步增长。与就业扩张、劳动投入/工时变化、低生产率岗位扩张、产业结构变化或资本/资源投入拉动等机制相容；不得据此断言增长一定由就业扩张驱动。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2017,
+      "gdpGrowth": 1.62345062245441,
+      "laborProductivityGrowth": 0.53,
+      "impliedEmploymentGrowth": 0.010876858872519657,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2018,
+      "gdpGrowth": 0.834143845965585,
+      "laborProductivityGrowth": -1.37,
+      "impliedEmploymentGrowth": 0.02234760058770746,
+      "stateCode": "B",
+      "stateNameZh": "投入或就业扩张型增长",
+      "stateNameEn": "Input- or Employment-Led Expansion",
+      "shadowOrdinalCode": 1,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth <= 0",
+      "interpretation": "总产出增长，但每名就业人员产出未同步增长。与就业扩张、劳动投入/工时变化、低生产率岗位扩张、产业结构变化或资本/资源投入拉动等机制相容；不得据此断言增长一定由就业扩张驱动。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2019,
+      "gdpGrowth": -0.308496921143259,
+      "laborProductivityGrowth": -1.42,
+      "impliedEmploymentGrowth": 0.01127513774453992,
+      "stateCode": "D",
+      "stateNameZh": "广义收缩",
+      "stateNameEn": "Broad-Based Contraction",
+      "shadowOrdinalCode": -2,
+      "classificationRule": "gdpGrowth <= 0 AND laborProductivityGrowth <= 0",
+      "interpretation": "总产出与每名就业人员产出同时恶化。通常比单看 GDP 负增长给出更强的动能恶化信号。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2020,
+      "gdpGrowth": -4.28327942675573,
+      "laborProductivityGrowth": -3.5,
+      "impliedEmploymentGrowth": -0.008116885251354677,
+      "stateCode": "D",
+      "stateNameZh": "广义收缩",
+      "stateNameEn": "Broad-Based Contraction",
+      "shadowOrdinalCode": -2,
+      "classificationRule": "gdpGrowth <= 0 AND laborProductivityGrowth <= 0",
+      "interpretation": "总产出与每名就业人员产出同时恶化。通常比单看 GDP 负增长给出更强的动能恶化信号。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2021,
+      "gdpGrowth": 3.56419531474475,
+      "laborProductivityGrowth": 2.79,
+      "impliedEmploymentGrowth": 0.007531815495133154,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2022,
+      "gdpGrowth": 1.33164750653741,
+      "laborProductivityGrowth": 0.25,
+      "impliedEmploymentGrowth": 0.010789501312093774,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "JPN",
+      "year": 2023,
+      "gdpGrowth": 0.720785304749811,
+      "laborProductivityGrowth": 1.07,
+      "impliedEmploymentGrowth": -0.0034551765632747644,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2001,
+      "gdpGrowth": 0.955538337599847,
+      "laborProductivityGrowth": 1,
+      "impliedEmploymentGrowth": -0.0004402144792093887,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2002,
+      "gdpGrowth": 1.70044733078285,
+      "laborProductivityGrowth": 2.13,
+      "impliedEmploymentGrowth": -0.004205940166622568,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2003,
+      "gdpGrowth": 2.79560596378604,
+      "laborProductivityGrowth": 2.51,
+      "impliedEmploymentGrowth": 0.002786127829343954,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2004,
+      "gdpGrowth": 3.84777169267127,
+      "laborProductivityGrowth": 2.5,
+      "impliedEmploymentGrowth": 0.013148992123622305,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2005,
+      "gdpGrowth": 3.48354993710312,
+      "laborProductivityGrowth": 1.72,
+      "impliedEmploymentGrowth": 0.01733729784804461,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2006,
+      "gdpGrowth": 2.78453963674239,
+      "laborProductivityGrowth": 0.87,
+      "impliedEmploymentGrowth": 0.01898026803551489,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2007,
+      "gdpGrowth": 2.0038583039496,
+      "laborProductivityGrowth": 1.14,
+      "impliedEmploymentGrowth": 0.008541213208914211,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2008,
+      "gdpGrowth": 0.113587247501258,
+      "laborProductivityGrowth": 0.27,
+      "impliedEmploymentGrowth": -0.0015599157524557317,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2009,
+      "gdpGrowth": -2.5765002366652,
+      "laborProductivityGrowth": 1.1,
+      "impliedEmploymentGrowth": -0.03636498750410677,
+      "stateCode": "C",
+      "stateNameZh": "生产率上升型收缩",
+      "stateNameEn": "Productivity-Up Contraction",
+      "shadowOrdinalCode": -1,
+      "classificationRule": "gdpGrowth <= 0 AND laborProductivityGrowth > 0",
+      "interpretation": "GDP 收缩，但每名就业人员 GDP 上升。与就业人数下降、岗位构成变化、低生产率岗位退出、行业重组或危机期选择效应等机制相容；不得据此断言揭示了低生产率岗位退出，也不得解释为技术效率改善。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2010,
+      "gdpGrowth": 2.69519258673525,
+      "laborProductivityGrowth": 3.14,
+      "impliedEmploymentGrowth": -0.0043126567118940695,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2011,
+      "gdpGrowth": 1.56440685205419,
+      "laborProductivityGrowth": 0.67,
+      "impliedEmploymentGrowth": 0.008884542088548608,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2012,
+      "gdpGrowth": 2.28911339009767,
+      "laborProductivityGrowth": 0.59,
+      "impliedEmploymentGrowth": 0.016891474203178047,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2013,
+      "gdpGrowth": 2.11783009443471,
+      "laborProductivityGrowth": 1.07,
+      "impliedEmploymentGrowth": 0.01036737008444355,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2014,
+      "gdpGrowth": 2.52381981757846,
+      "laborProductivityGrowth": 0.74,
+      "impliedEmploymentGrowth": 0.017707165153647564,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2015,
+      "gdpGrowth": 2.94555045227337,
+      "laborProductivityGrowth": 1.32,
+      "impliedEmploymentGrowth": 0.016043727322081924,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2016,
+      "gdpGrowth": 1.81945147909089,
+      "laborProductivityGrowth": 0.17,
+      "impliedEmploymentGrowth": 0.016466521704012083,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2017,
+      "gdpGrowth": 2.45762230126449,
+      "laborProductivityGrowth": 0.85,
+      "impliedEmploymentGrowth": 0.015940726834551278,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2018,
+      "gdpGrowth": 2.96650506701943,
+      "laborProductivityGrowth": 1.61,
+      "impliedEmploymentGrowth": 0.013350113837411914,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2019,
+      "gdpGrowth": 2.58382533052225,
+      "laborProductivityGrowth": 1.18,
+      "impliedEmploymentGrowth": 0.013874533806308209,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2020,
+      "gdpGrowth": -2.081375977796,
+      "laborProductivityGrowth": 3.95,
+      "impliedEmploymentGrowth": -0.05802189492829246,
+      "stateCode": "C",
+      "stateNameZh": "生产率上升型收缩",
+      "stateNameEn": "Productivity-Up Contraction",
+      "shadowOrdinalCode": -1,
+      "classificationRule": "gdpGrowth <= 0 AND laborProductivityGrowth > 0",
+      "interpretation": "GDP 收缩，但每名就业人员 GDP 上升。与就业人数下降、岗位构成变化、低生产率岗位退出、行业重组或危机期选择效应等机制相容；不得据此断言揭示了低生产率岗位退出，也不得解释为技术效率改善。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2021,
+      "gdpGrowth": 6.15202247867526,
+      "laborProductivityGrowth": 2.64,
+      "impliedEmploymentGrowth": 0.03421689866207389,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2022,
+      "gdpGrowth": 2.52421385073222,
+      "laborProductivityGrowth": -0.66,
+      "impliedEmploymentGrowth": 0.03205369288033255,
+      "stateCode": "B",
+      "stateNameZh": "投入或就业扩张型增长",
+      "stateNameEn": "Input- or Employment-Led Expansion",
+      "shadowOrdinalCode": 1,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth <= 0",
+      "interpretation": "总产出增长，但每名就业人员产出未同步增长。与就业扩张、劳动投入/工时变化、低生产率岗位扩张、产业结构变化或资本/资源投入拉动等机制相容；不得据此断言增长一定由就业扩张驱动。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    },
+    {
+      "schemaVersion": "1.0.0",
+      "country": "USA",
+      "year": 2023,
+      "gdpGrowth": 2.93436322440155,
+      "laborProductivityGrowth": 1.21,
+      "impliedEmploymentGrowth": 0.017037478751126933,
+      "stateCode": "A",
+      "stateNameZh": "广义扩张",
+      "stateNameEn": "Broad-Based Expansion",
+      "shadowOrdinalCode": 2,
+      "classificationRule": "gdpGrowth > 0 AND laborProductivityGrowth > 0",
+      "interpretation": "总产出与每名就业人员产出同步增长。注意：这不等于所有居民普遍受益，也不等于就业一定增长。",
+      "sourceReferences": {
+        "gdpGrowth": "World Bank WDI API: indicator NY.GDP.MKTP.KD.ZG (GDP growth, annual %), curated at data/real/curated/curated.json (Phase 8)",
+        "laborProductivity": "World Bank WDI API: indicator SL.GDP.PCAP.EM.KD (GDP per person employed, constant 2021 PPP $), staged at data/phase10/staged/laborProductivity.json (Phase 10A)"
+      },
+      "generatedAt": "2026-07-13T05:07:23.865Z"
+    }
+  ]
+}

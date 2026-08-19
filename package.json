@@ -1,0 +1,35 @@
+{
+  "name": "national-development-candlestick",
+  "private": false,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "National Development Candlestick — interactive multi-country development-analysis prototype built on real World Bank WDI data (4-country pilot). 国家发展 K 线图：基于 World Bank WDI 真实数据的交互式多国发展分析原型（4 国试点）。",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:safe": "vitest run --config vitest.safe.config.ts",
+    "test:frontend": "vitest run tests/frontend-ui",
+    "test:integration": "vitest run tests/integration"
+  },
+  "dependencies": {
+    "echarts": "^5.5.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zustand": "^4.5.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^26.1.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "3.2.4"
+  }
+}

@@ -1,0 +1,121 @@
+/* Phase 17D.4 — Layer 2 发展动能最小原型样式（研究实验层，零轴柱状） */
+
+.l2mm {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid rgba(79, 192, 141, 0.35);
+  border-radius: 8px;
+  background: rgba(20, 34, 30, 0.6);
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.l2mm:focus {
+  outline: 2px solid #4fc08d;
+  outline-offset: 2px;
+}
+
+.l2mm-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px 12px;
+}
+
+.l2mm-head h3 {
+  margin: 0;
+  font-size: 15px;
+  color: #dbe4f0;
+}
+
+.l2mm-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.l2mm-badge {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: rgba(79, 192, 141, 0.15);
+  border: 1px solid rgba(79, 192, 141, 0.4);
+  color: #9ce8c4;
+  white-space: nowrap;
+}
+
+.l2mm-badge-not_official_index,
+.l2mm-badge-no_ranking,
+.l2mm-badge-no_composite {
+  background: rgba(255, 178, 79, 0.12);
+  border-color: rgba(255, 178, 79, 0.45);
+  color: #ffcf9c;
+}
+
+.l2mm-disclaimer {
+  font-size: 12px;
+  line-height: 1.6;
+  color: #b8c2d0;
+}
+
+.l2mm-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 6px 16px;
+  margin: 10px 0;
+  font-size: 12px;
+}
+
+.l2mm-meta dt {
+  color: #8b96a5;
+  display: inline;
+}
+
+.l2mm-meta dt::after {
+  content: "：";
+}
+
+.l2mm-meta dd {
+  display: inline;
+  margin: 0;
+  color: #dbe4f0;
+  overflow-wrap: anywhere;
+}
+
+.l2mm-chart {
+  width: 100%;
+  height: 320px;
+  min-width: 0;
+}
+
+.l2mm-sr-summary {
+  font-size: 11px;
+  color: #7d8797;
+  line-height: 1.5;
+}
+
+.l2mm-blocked {
+  border-color: rgba(255, 99, 99, 0.5);
+}
+
+.l2mm-blocked-title {
+  color: #ff9c9c;
+  font-size: 13px;
+}
+
+.l2mm-blocked ul {
+  font-size: 12px;
+  color: #e3b8b8;
+}
+
+@media (max-width: 640px) {
+  .l2mm {
+    padding: 10px;
+  }
+  .l2mm-chart {
+    height: 240px;
+  }
+  .l2mm-meta {
+    grid-template-columns: 1fr;
+  }
+}

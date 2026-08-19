@@ -1,0 +1,805 @@
+/* ============================================================
+   Frontend Product Preview V1 —— 产品层样式
+   设计方向：现代宏观研究产品。克制、高信息质量、大留白、细边框、
+   强排版层级、数据优先、少量强调色、长历史感、专业但不冰冷。
+   暗色主题为“正式数据产品”，非后台黑色面板。
+   不采用：金融交易终端、霓虹、红涨绿跌、科技蓝发光、大量玻璃拟态。
+   ============================================================ */
+
+.pv-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+
+/* ---------- 顶部导航 ---------- */
+.pv-topnav {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 22px;
+  background: rgba(20, 27, 37, 0.86);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+.pv-brand {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+.pv-brand-main {
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: var(--text);
+}
+.pv-brand-sub {
+  font-size: 11px;
+  color: var(--text-faint);
+  margin-top: 2px;
+}
+.pv-nav {
+  display: flex;
+  gap: 4px;
+  margin-left: 8px;
+}
+.pv-nav button {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--text-dim);
+  padding: 7px 16px;
+  font-size: 13px;
+  border-radius: 8px;
+}
+.pv-nav button:hover {
+  color: var(--text);
+  background: var(--panel-2);
+}
+.pv-nav button.active {
+  color: #cfe4ff;
+  background: rgba(78, 161, 255, 0.14);
+  border-color: var(--accent);
+}
+.pv-topnav-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.pv-pill-real {
+  font-size: 11px;
+  color: var(--accent-2);
+  border: 1px solid rgba(54, 197, 176, 0.4);
+  background: rgba(54, 197, 176, 0.08);
+  padding: 4px 10px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.pv-burger {
+  display: none;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 16px;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+.pv-mobilenav {
+  display: flex;
+  flex-direction: column;
+  border-bottom: 1px solid var(--border);
+  background: var(--panel);
+}
+.pv-mobilenav button {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  color: var(--text);
+  padding: 14px 22px;
+  font-size: 15px;
+  border-radius: 0;
+}
+.pv-mobilenav button.active {
+  color: #cfe4ff;
+  background: rgba(78, 161, 255, 0.1);
+}
+.pv-mobilenav-hint {
+  font-size: 11px;
+  color: var(--text-faint);
+}
+
+/* ---------- 主题切换 ---------- */
+.pv-theme {
+  position: relative;
+}
+.pv-theme-btn {
+  width: 34px;
+  height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+.pv-theme-btn:hover {
+  border-color: var(--border-2);
+  background: var(--btn-hover, var(--panel-2));
+}
+.pv-theme-menu {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  z-index: 40;
+  min-width: 148px;
+  background: var(--panel);
+  border: 1px solid var(--border-2);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.pv-theme-menu button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  border: none;
+  border-radius: 7px;
+  color: var(--text-dim);
+  font-size: 13px;
+  padding: 8px 10px;
+  text-align: left;
+  cursor: pointer;
+}
+.pv-theme-menu button:hover {
+  background: var(--panel-2);
+  color: var(--text);
+}
+.pv-theme-menu button.active {
+  color: var(--accent);
+  background: var(--btn-active-bg, rgba(78, 161, 255, 0.12));
+}
+
+.pv-body {
+  flex: 1;
+  padding: 26px 22px 60px;
+}
+.pv-research {
+  margin: -8px -8px 0;
+}
+
+/* ---------- 通用 ---------- */
+.pv-muted {
+  color: var(--text-dim);
+  font-size: 12px;
+}
+.pv-footnote {
+  color: var(--text-faint);
+  font-size: 11px;
+  margin: 10px 2px 0;
+}
+.pv-evidence-btn {
+  background: rgba(78, 161, 255, 0.1);
+  border: 1px solid var(--accent);
+  color: #cfe4ff;
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.pv-evidence-btn:hover {
+  background: rgba(78, 161, 255, 0.18);
+}
+
+/* ---------- Overview ---------- */
+.pv-overview {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.pv-hero {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.pv-hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.pv-country-switch {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.pv-country-switch button {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  padding: 8px 18px;
+  font-size: 14px;
+  border-radius: 999px;
+}
+.pv-country-switch button:hover {
+  color: var(--text);
+  border-color: var(--border-2);
+}
+.pv-country-switch button.active {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+  font-weight: 600;
+}
+.pv-hero-title h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: var(--text);
+}
+.pv-hero-title-en {
+  font-size: 13px;
+  color: var(--text-faint);
+  margin-top: 4px;
+  letter-spacing: 0.2px;
+}
+.pv-hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.pv-metric-switch {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.pv-metric-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.pv-metric-group-label {
+  font-size: 11px;
+  color: var(--text-faint);
+  width: 36px;
+  flex: none;
+}
+.pv-metric-group-btns {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.pv-metric-group-btns button {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.pv-metric-group-btns button:hover {
+  color: var(--text);
+  border-color: var(--border-2);
+}
+.pv-metric-group-btns button.active {
+  color: #cfe4ff;
+  background: rgba(78, 161, 255, 0.14);
+  border-color: var(--accent);
+}
+
+.pv-time-switch {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pv-time-switch button {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+.pv-time-switch button.active {
+  color: #cfe4ff;
+  background: rgba(78, 161, 255, 0.14);
+  border-color: var(--accent);
+}
+.pv-event-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text-dim);
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+/* ---------- 主图 ---------- */
+.pv-chart-section {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px 18px 18px;
+}
+.pv-chart-wrap {
+  position: relative;
+  width: 100%;
+}
+.pv-chart {
+  width: 100%;
+  height: 460px;
+}
+
+/* 控制区整合面板：把指标 / 时间 / 事件收进一个连贯卡片，减少碎片感 */
+.pv-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.pv-chart-empty {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-faint);
+  font-size: 13px;
+}
+
+/* ---------- 快照卡 ---------- */
+.pv-snapshot {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.pv-snapshot-head {
+  font-size: 12px;
+  color: var(--text-dim);
+  letter-spacing: 0.3px;
+}
+.pv-snapshot-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.pv-snap-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 18px;
+}
+.pv-snap-name {
+  font-size: 12px;
+  color: var(--text-dim);
+}
+.pv-snap-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--text);
+  margin: 6px 0 2px;
+  letter-spacing: 0.3px;
+}
+.pv-snap-sub {
+  font-size: 11px;
+  color: var(--text-faint);
+}
+.pv-snap-chg {
+  font-size: 12px;
+  color: var(--text-dim);
+  margin-top: 8px;
+}
+.pv-snap-chg b {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* ---------- Compare ---------- */
+.pv-compare {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.pv-compare-toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 16px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+.pv-compare-countries {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.pv-add-country {
+  position: relative;
+}
+.pv-add-btn {
+  background: transparent;
+  border: 1px dashed var(--border-2);
+  color: var(--text-dim);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s;
+}
+.pv-add-btn:hover:not(:disabled) {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.pv-add-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.pv-add-pop {
+  position: absolute;
+  left: 0;
+  top: 36px;
+  z-index: 40;
+  min-width: 140px;
+  background: var(--panel);
+  border: 1px solid var(--border-2);
+  border-radius: 10px;
+  box-shadow: var(--shadow);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.pv-add-pop button {
+  background: transparent;
+  border: none;
+  border-radius: 7px;
+  color: var(--text-dim);
+  font-size: 13px;
+  padding: 8px 10px;
+  text-align: left;
+  cursor: pointer;
+}
+.pv-add-pop button:hover {
+  background: var(--panel-2);
+  color: var(--text);
+}
+.pv-add-empty {
+  font-size: 12px;
+  color: var(--text-faint);
+  padding: 8px 10px;
+}
+.pv-compare-tools {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.pv-compare-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.pv-compare-title h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+/* ---------- 数据证据抽屉 ---------- */
+.pv-drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 11, 16, 0.55);
+  z-index: 50;
+  display: flex;
+  justify-content: flex-end;
+}
+.pv-drawer {
+  width: 420px;
+  max-width: 92vw;
+  height: 100%;
+  background: var(--panel);
+  border-left: 1px solid var(--border-2);
+  box-shadow: -8px 0 30px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  animation: pv-slide-in 0.18s ease-out;
+}
+@keyframes pv-slide-in {
+  from {
+    transform: translateX(24px);
+    opacity: 0.6;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.pv-drawer-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 18px 20px;
+  border-bottom: 1px solid var(--border);
+}
+.pv-drawer-eyebrow {
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--accent-2);
+}
+.pv-drawer-head h3 {
+  margin: 6px 0 2px;
+  font-size: 18px;
+  color: var(--text);
+}
+.pv-drawer-sub {
+  font-size: 11px;
+  color: var(--text-faint);
+}
+.pv-icon-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  border-radius: 8px;
+  width: 30px;
+  height: 30px;
+  font-size: 14px;
+}
+.pv-drawer-body {
+  padding: 16px 20px 28px;
+  overflow-y: auto;
+}
+.pv-prov-row {
+  display: flex;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 12px;
+}
+.pv-prov-label {
+  width: 96px;
+  flex: none;
+  color: var(--text-faint);
+}
+.pv-prov-value {
+  color: var(--text);
+  word-break: break-word;
+}
+.pv-prov-muted {
+  color: var(--text-faint);
+}
+.pv-prov-hash,
+.pv-prov-code {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--accent-2);
+  background: rgba(54, 197, 176, 0.08);
+  border: 1px solid rgba(54, 197, 176, 0.25);
+  border-radius: 6px;
+  padding: 2px 6px;
+}
+.pv-prov-section {
+  margin-top: 18px;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  border-left: 2px solid var(--accent);
+  padding-left: 8px;
+}
+.pv-prov-breaks {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 12px;
+  color: var(--text-dim);
+}
+.pv-prov-breaks li {
+  margin: 4px 0;
+}
+.pv-prov-note {
+  font-size: 12px;
+  color: var(--text-dim);
+  line-height: 1.6;
+  margin: 8px 0 0;
+}
+.pv-link {
+  color: var(--accent);
+  text-decoration: none;
+  word-break: break-all;
+}
+.pv-link:hover {
+  text-decoration: underline;
+}
+
+/* ---------- 焦点态（a11y + 细节打磨，统一描边） ---------- */
+.pv-theme-btn:focus-visible,
+.pv-evidence-btn:focus-visible,
+.pv-icon-btn:focus-visible,
+.pv-add-btn:focus-visible,
+.pv-add-pop button:focus-visible,
+.pv-theme-menu button:focus-visible,
+.pv-country-switch button:focus-visible,
+.pv-metric-group-btns button:focus-visible,
+.pv-time-switch button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.pv-nav button:focus-visible,
+.pv-mobilenav button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 860px) {
+  .pv-nav {
+    display: none;
+  }
+  .pv-burger {
+    display: inline-block;
+  }
+  .pv-brand-sub {
+    display: none;
+  }
+  .pv-topnav {
+    gap: 12px;
+    padding: 10px 14px;
+  }
+  .pv-topnav-right {
+    gap: 10px;
+  }
+  .pv-body {
+    padding: 16px 12px 48px;
+  }
+  .pv-chart {
+    height: 300px;
+  }
+  .pv-snapshot-cards {
+    grid-template-columns: 1fr;
+  }
+  .pv-hero-title h1 {
+    font-size: 24px;
+  }
+  .pv-metric-group-label {
+    width: auto;
+  }
+  .pv-control-label {
+    width: auto;
+  }
+  /* 移动端加大触控目标，避免误触 */
+  .pv-country-switch button,
+  .pv-metric-group-btns button,
+  .pv-time-switch button,
+  .pv-add-btn {
+    min-height: 38px;
+  }
+  .pv-theme-btn {
+    width: 38px;
+    height: 38px;
+  }
+  .pv-theme-menu {
+    top: 44px;
+  }
+  /* Compare 工具栏在窄屏自然换行，不变成超长表单 */
+  .pv-compare-toolbar {
+    gap: 12px;
+  }
+  .pv-compare-tools {
+    gap: 14px;
+  }
+  /* 证据抽屉占满屏幕，贴合移动端阅读 */
+  .pv-drawer {
+    width: 100%;
+    max-width: 100vw;
+  }
+}
+
+/* 极窄屏：隐藏真实数据 pill，为主题切换让出空间，避免顶栏拥挤 */
+@media (max-width: 480px) {
+  .pv-pill-real {
+    display: none;
+  }
+  .pv-topnav-right {
+    gap: 8px;
+  }
+  .pv-add-pop {
+    left: auto;
+    right: 0;
+    min-width: 160px;
+  }
+  .pv-hero-top {
+    align-items: stretch;
+  }
+}
+
+/* ---------- 日间模式覆盖：把硬编码语义色替换为浅色体系 ---------- */
+[data-theme="light"] .pv-topnav {
+  background: rgba(255, 255, 255, 0.88);
+}
+[data-theme="light"] .pv-nav button.active {
+  color: var(--btn-active-text);
+  background: var(--btn-active-bg);
+  border-color: var(--accent);
+}
+[data-theme="light"] .pv-mobilenav button.active {
+  color: var(--btn-active-text);
+  background: var(--btn-active-bg);
+}
+[data-theme="light"] .pv-pill-real {
+  color: var(--accent-2);
+  border-color: rgba(15, 163, 137, 0.4);
+  background: rgba(15, 163, 137, 0.08);
+}
+[data-theme="light"] .pv-evidence-btn {
+  background: rgba(47, 127, 224, 0.12);
+  border-color: var(--accent);
+  color: var(--btn-active-text);
+}
+[data-theme="light"] .pv-evidence-btn:hover {
+  background: rgba(47, 127, 224, 0.2);
+}
+[data-theme="light"] .pv-country-switch button.active {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+[data-theme="light"] .pv-metric-group-btns button.active {
+  color: var(--btn-active-text);
+  background: var(--btn-active-bg);
+  border-color: var(--accent);
+}
+[data-theme="light"] .pv-time-switch button.active {
+  color: var(--btn-active-text);
+  background: var(--btn-active-bg);
+  border-color: var(--accent);
+}
+[data-theme="light"] .pv-drawer-backdrop {
+  background: rgba(31, 42, 58, 0.32);
+}
+[data-theme="light"] .pv-drawer {
+  box-shadow: -8px 0 30px rgba(31, 42, 58, 0.16);
+}
+[data-theme="light"] .pv-prov-hash,
+[data-theme="light"] .pv-prov-code {
+  color: var(--accent-2);
+  background: rgba(15, 163, 137, 0.08);
+  border-color: rgba(15, 163, 137, 0.25);
+}
+[data-theme="light"] .pv-link {
+  color: var(--link);
+}

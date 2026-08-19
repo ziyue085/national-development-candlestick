@@ -1,0 +1,21 @@
+National Development Candlestick
+===============================
+
+DATA
+----
+Product data is derived from the World Bank, World Development Indicators (WDI),
+retrieved via the World Bank Open Data API (https://api.worldbank.org/v2).
+WDI is made available under the Creative Commons Attribution 4.0 International
+license (CC BY 4.0).
+
+  Attribution: World Bank, World Development Indicators, CC BY 4.0.
+  License:    https://creativecommons.org/licenses/by/4.0/
+  Terms:      https://www.worldbank.org/en/about/legal/terms-of-use
+
+The product does NOT include any data values from FRED, IMF, OECD, or other
+redistribution-restricted sources. Those sources are referenced only in an
+internal source registry as "considered but excluded"; no such data is shipped.
+
+SOFTWARE
+--------
+This project is licensed under the MIT License. See LICENSE.

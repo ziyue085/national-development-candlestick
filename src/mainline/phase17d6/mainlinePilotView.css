@@ -1,0 +1,368 @@
+/* Phase 17D.6 — 真实主线 Pilot 视图样式（中性配色，不表达价值优劣） */
+
+.mp-root {
+  margin: 16px 0;
+  padding: 16px;
+  border: 1px solid rgba(154, 164, 178, 0.25);
+  border-radius: 10px;
+  background: rgba(20, 26, 36, 0.55);
+  color: #d5dbe4;
+}
+
+.mp-header h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.mp-disclaimer {
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  color: #9aa4b2;
+  line-height: 1.6;
+}
+
+.mp-selector {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.mp-caption {
+  font-size: 12.5px;
+  color: #9aa4b2;
+  min-width: 44px;
+}
+
+.mp-opt {
+  padding: 5px 12px;
+  border-radius: 16px;
+  border: 1px solid rgba(154, 164, 178, 0.35);
+  background: transparent;
+  color: #d5dbe4;
+  font-size: 12.5px;
+  cursor: pointer;
+}
+
+.mp-opt:focus-visible {
+  outline: 2px solid #4c9aff;
+  outline-offset: 2px;
+}
+
+.mp-opt-active {
+  border-color: #4c9aff;
+  background: rgba(76, 154, 255, 0.16);
+}
+
+.mp-current {
+  font-size: 12.5px;
+  color: #9aa4b2;
+  margin: 4px 0 12px;
+}
+
+.mp-block {
+  border: 1px solid rgba(154, 164, 178, 0.2);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.mp-blocked {
+  border-color: rgba(255, 179, 71, 0.5);
+  background: rgba(255, 179, 71, 0.06);
+}
+
+.mp-blocked h4 {
+  margin: 0 0 6px;
+  color: #ffb347;
+  font-size: 14px;
+}
+
+.mp-blocked ul {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-size: 12.5px;
+}
+
+.mp-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+
+.mp-label {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  border: 1px solid rgba(154, 164, 178, 0.4);
+  color: #9aa4b2;
+}
+
+.mp-chart {
+  width: 100%;
+  height: 320px;
+}
+
+.mp-sr-summary {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.mp-identity {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 6px 16px;
+  margin: 12px 0 0;
+  font-size: 12.5px;
+}
+
+.mp-identity div {
+  display: flex;
+  gap: 8px;
+}
+
+.mp-identity dt {
+  color: #9aa4b2;
+  min-width: 72px;
+  flex-shrink: 0;
+}
+
+.mp-identity dd {
+  margin: 0;
+  word-break: break-word;
+}
+
+.mp-note {
+  font-size: 12px;
+  color: #c8a24d;
+  margin: 8px 0 0;
+}
+
+.mp-method {
+  margin-top: 12px;
+  font-size: 12.5px;
+}
+
+.mp-method summary {
+  cursor: pointer;
+  color: #9aa4b2;
+}
+
+.mp-method summary:focus-visible {
+  outline: 2px solid #4c9aff;
+  outline-offset: 2px;
+}
+
+.mp-direction-note {
+  margin: 8px 0;
+  color: #d5dbe4;
+}
+
+.mp-method-list {
+  margin: 6px 0;
+  padding-left: 18px;
+  line-height: 1.7;
+  color: #9aa4b2;
+}
+
+.mp-labels-full {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.mp-labels-full code {
+  font-size: 10.5px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(154, 164, 178, 0.12);
+  color: #9aa4b2;
+}
+
+/* 时间范围控制（17D.7） */
+.mp-time {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+}
+.mp-time select {
+  background: rgba(30, 35, 44, 0.8);
+  border: 1px solid rgba(154, 164, 178, 0.3);
+  border-radius: 4px;
+  color: #e0e5ec;
+  padding: 3px 8px;
+  font-size: 12.5px;
+}
+.mp-btn-sm {
+  padding: 3px 10px;
+  border: 1px solid rgba(154, 164, 178, 0.3);
+  border-radius: 4px;
+  background: rgba(154, 164, 178, 0.08);
+  color: #c0c7d2;
+  cursor: pointer;
+  font-size: 11.5px;
+}
+.mp-btn-sm:hover { background: rgba(154, 164, 178, 0.16); }
+.mp-btn-sm:focus-visible { outline: 2px solid #4c9aff; outline-offset: 2px; }
+
+/* 数据表（17D.7） */
+.mp-data { margin-top: 12px; }
+.mp-data summary {
+  cursor: pointer;
+  color: #4c9aff;
+  font-size: 12.5px;
+  padding: 4px 0;
+}
+.mp-table-wrap { overflow-x: auto; max-height: 360px; overflow-y: auto; }
+.mp-table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.mp-table th, .mp-table td {
+  border: 1px solid rgba(154, 164, 178, 0.12);
+  padding: 3px 8px;
+  text-align: right;
+}
+.mp-table th { background: rgba(15, 17, 22, 0.6); color: #9aa4b2; position: sticky; top: 0; }
+.mp-table td:first-child { text-align: center; color: #9aa4b2; }
+.mp-null { color: #6a7380; font-style: italic; }
+
+/* 导出按钮（17D.7） */
+.mp-exports { margin: 10px 0; }
+.mp-btn {
+  padding: 6px 14px;
+  border: 1px solid rgba(76, 154, 255, 0.35);
+  border-radius: 6px;
+  background: rgba(76, 154, 255, 0.1);
+  color: #4c9aff;
+  cursor: pointer;
+  font-size: 12.5px;
+  margin: 4px 6px 4px 0;
+}
+.mp-btn:hover { background: rgba(76, 154, 255, 0.18); }
+.mp-btn:focus-visible { outline: 2px solid #4c9aff; outline-offset: 2px; }
+
+.mp-footer p {
+  font-size: 11.5px;
+  color: #7d8695;
+  line-height: 1.6;
+  margin: 8px 0 0;
+}
+
+@media (max-width: 480px) {
+  .mp-root {
+    padding: 10px;
+  }
+
+  .mp-selector {
+    gap: 6px;
+  }
+
+  .mp-caption {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .mp-opt {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .mp-chart {
+    height: 240px;
+  }
+
+  .mp-identity {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Phase 17D.8 — 可复现链接与内容指纹 */
+.mp-digest {
+  font-size: 12px;
+  color: #9aa4b2;
+  line-height: 1.6;
+}
+.mp-digest code {
+  color: #cbd5e1;
+  background: rgba(148, 163, 184, 0.12);
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+.mp-share {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+  font-size: 12px;
+  color: #9aa4b2;
+}
+.mp-share-input {
+  flex: 1 1 320px;
+  min-width: 220px;
+  padding: 5px 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  color: #cbd5e1;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 6px;
+}
+
+/* Phase 17D.8 — 语义契约面板 */
+.mp-semantics {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 8px;
+  background: rgba(30, 41, 59, 0.35);
+}
+.mp-semantics-title {
+  margin: 0 0 8px;
+  font-size: 14px;
+  color: #cbd5e1;
+}
+.mp-warnings {
+  margin: 8px 0 0;
+  padding-left: 18px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: #9aa4b2;
+}
+.mp-warnings li { margin-bottom: 2px; }
+
+/* Phase 17D.8 — 无障碍与移动端加固 */
+.mp-share-input:focus-visible,
+.mp-root [tabindex]:focus-visible {
+  outline: 2px solid #4c9aff;
+  outline-offset: 2px;
+}
+@media (max-width: 700px) {
+  .mp-chart { height: 260px; }
+  .mp-share { flex-direction: column; align-items: stretch; }
+  .mp-share-input { width: 100%; }
+  .mp-exports { flex-wrap: wrap; gap: 8px; }
+  .mp-table-wrap { overflow-x: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mp-root *,
+  .mp-root *::before,
+  .mp-root *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+@media (prefers-contrast: more) {
+  .mp-note, .mp-warnings, .mp-digest, .mp-share { color: #e2e8f0; }
+}
